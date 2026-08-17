@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dhaka Clean Masters - Professional sofa cleaning, washroom cleaning, marble polishing and pest control services in Dhaka.">
+  <title>Dhaka Clean Masters | Professional Cleaning Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#031b31; --bg2:#062844; --card:#0b2c49; --green:#62d52f;
+      --green2:#36b51e; --text:#f6fbff; --muted:#b9c8d5; --line:rgba(255,255,255,.11);
+      --shadow:0 18px 50px rgba(0,0,0,.28);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1120px,92%);margin:auto}
+    header{position:fixed;top:0;left:0;width:100%;z-index:100;background:rgba(3,27,49,.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:800;letter-spacing:.3px}
+    .logo-mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--green),#1591dc);display:grid;place-items:center;box-shadow:0 0 25px rgba(98,213,47,.25)}
+    .logo-mark span{font-size:21px}
+    .logo small{display:block;color:var(--muted);font-size:8px;letter-spacing:2px;margin-top:-4px}
+    .navlinks{display:flex;gap:28px;color:#dbe7ef;font-size:14px;font-weight:600}
+    .navlinks a{transition:.25s}.navlinks a:hover{color:var(--green)}
+    .navbtn{background:var(--green);color:#062010;padding:12px 18px;border-radius:10px;font-weight:800;font-size:14px;box-shadow:0 8px 25px rgba(98,213,47,.22)}
+    .menu{display:none;background:none;border:0;color:white;font-size:27px}
+    .hero{min-height:780px;padding-top:76px;display:flex;align-items:center;position:relative;overflow:hidden;background:
+      radial-gradient(circle at 80% 20%,rgba(54,181,30,.12),transparent 28%),
+      radial-gradient(circle at 15% 60%,rgba(22,140,215,.10),transparent 30%)}
+    .hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:55px 55px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+    .hero:before{content:"";position:absolute;inset:-20%;background:
+      radial-gradient(circle at 78% 28%,rgba(98,213,47,.24),transparent 22%),
+      radial-gradient(circle at 15% 68%,rgba(16,144,220,.20),transparent 25%),
+      radial-gradient(circle at 55% 75%,rgba(98,213,47,.10),transparent 20%),
+      linear-gradient(135deg,#021526 0%,#052b49 48%,#031a2e 100%);
+      animation:heroGlow 12s ease-in-out infinite alternate;opacity:1}
+    .hero-content{position:relative;z-index:1;width:650px;padding:80px 0}
+    .eyebrow{display:inline-flex;padding:8px 13px;border:1px solid rgba(98,213,47,.35);background:rgba(98,213,47,.06);color:var(--green);border-radius:999px;font-size:13px;font-weight:700;margin-bottom:22px}
+    h1{font-family:Poppins,sans-serif;font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-2px;margin-bottom:24px}
+    h1 span,.section-title span{color:var(--green)}
+    .hero p{font-size:17px;color:#d0dbe3;max-width:580px;margin-bottom:30px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{padding:14px 22px;border-radius:11px;font-weight:800;border:1px solid var(--line);display:inline-flex;align-items:center;gap:10px;transition:.25s}
+    .btn.primary{background:var(--green);color:#071a0b;border-color:var(--green)}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.2)}
+    .stats{display:flex;gap:35px;margin-top:48px;flex-wrap:wrap}
+    .stat{border-right:1px solid var(--line);padding-right:32px}.stat:last-child{border:0}
+    .stat strong{font-size:25px}.stat div{font-size:12px;color:var(--muted)}
+    section{padding:95px 0}
+    .section-head{text-align:center;max-width:680px;margin:0 auto 48px}
+    .kicker{font-size:12px;letter-spacing:2px;color:var(--green);font-weight:800;text-transform:uppercase}
+    .section-title{font-family:Poppins,sans-serif;font-size:42px;line-height:1.15;margin:10px 0 13px}
+    .section-head p{color:var(--muted)}
+    .services{background:linear-gradient(180deg,var(--bg),#05243d)}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .card{background:linear-gradient(180deg,rgba(13,52,81,.95),rgba(8,38,63,.95));border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.35s;box-shadow:var(--shadow)}
+    .card:hover{transform:translateY(-9px);border-color:rgba(98,213,47,.45);box-shadow:0 24px 60px rgba(0,0,0,.38)}
+    .card-img{height:170px;background:linear-gradient(135deg,#0b4565,#0a7132);position:relative}
+    .card-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(3,27,49,.75))}
+    .icon{position:absolute;z-index:2;left:16px;top:16px;width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#0b2510;font-size:20px}
+    .card-body{padding:20px}.card h3{font-family:Poppins,sans-serif;margin-bottom:8px}.card p{color:var(--muted);font-size:13px;margin-bottom:13px}.learn{color:var(--green);font-size:13px;font-weight:800}
+    .why{background:#041f35}.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.why-item{text-align:center;padding:28px 16px}.why-icon{width:55px;height:55px;margin:0 auto 14px;border-radius:16px;background:rgba(98,213,47,.13);display:grid;place-items:center;color:var(--green);font-size:25px}.why-item h3{font-family:Poppins,sans-serif;font-size:17px}.why-item p{font-size:13px;color:var(--muted);margin-top:7px}
+    .work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.work{height:210px;border-radius:17px;overflow:hidden;border:1px solid var(--line);position:relative;background:linear-gradient(135deg,#0a3d5d,#14733a)}.work:nth-child(2){background:linear-gradient(135deg,#07324f,#11612f)}.work:nth-child(3){background:linear-gradient(135deg,#0c4b68,#205f3c);filter:saturate(.95)}.work:nth-child(4){background:linear-gradient(135deg,#082d49,#0b6a38)}.work span{position:absolute;left:15px;bottom:13px;font-weight:700;text-shadow:0 2px 8px #000}
+    .cta{padding:65px 0;background:linear-gradient(120deg,#0a3555,#0c492a);position:relative;overflow:hidden}.cta:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;right:-100px;top:-130px;background:rgba(98,213,47,.13)}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative;z-index:1}.cta h2{font-family:Poppins,sans-serif;font-size:38px}.cta p{color:#d3e1e8;margin-top:6px}
+    footer{background:#021727;padding:65px 0 25px;border-top:1px solid var(--line)}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px}.footer-title{font-family:Poppins,sans-serif;margin-bottom:16px}.footer p,.footer a{color:var(--muted);font-size:13px}.footer a{display:block;margin:8px 0;transition:.2s}.footer a:hover{color:var(--green)}.copyright{border-top:1px solid var(--line);margin-top:45px;padding-top:20px;text-align:center;color:#7f95a5;font-size:12px}
+    .float-call{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#08200d;font-size:24px;z-index:99;box-shadow:0 8px 30px rgba(98,213,47,.4);animation:pulse 2s infinite}
+    @keyframes heroGlow{0%{transform:scale(1);filter:hue-rotate(0deg)}100%{transform:scale(1.08);filter:hue-rotate(8deg)}}
+    @keyframes pulse{0%,100%{box-shadow:0 8px 30px rgba(98,213,47,.35)}50%{box-shadow:0 8px 42px rgba(98,213,47,.7)}}
+    .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+    @media(max-width:900px){.navlinks,.navbtn{display:none}.menu{display:block}.grid,.why-grid,.work-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}.hero-content{width:100%}.hero{min-height:720px}.cta-inner{flex-direction:column;align-items:flex-start}}
+    @media(max-width:560px){.hero{min-height:720px}.hero-content{padding:55px 0}.hero p{font-size:15px}.stats{gap:20px}.stat{padding-right:20px}.grid,.why-grid,.work-grid,.footer-grid{grid-template-columns:1fr}.section-title{font-size:34px}.work{height:190px}.cta h2{font-size:30px}section{padding:70px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo"><div class="logo-mark"><span>✦</span></div><div>DHAKA<small>CLEAN MASTERS</small></div></a>
+      <div class="navlinks">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#why">Why Choose Us</a><a href="#work">Our Work</a><a href="#contact">Contact</a>
+      </div>
+      <a class="navbtn" href="tel:+8801952189284">☎ 01952-189284</a>
+      <button class="menu" onclick="alert('Please use the menu links above or scroll down.')">☰</button>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content reveal">
+        <div class="eyebrow">✦ Professional Cleaning Services in Dhaka</div>
+        <h1>We Clean,<br><span>You Relax!</span></h1>
+        <p>Dhaka Clean Masters provides professional cleaning services for your home, office, and commercial spaces. We deliver spotless results with care and dedication.</p>
+        <div class="actions"><a class="btn primary" href="#services">Our Services →</a><a class="btn" href="tel:+8801952189284">Contact Us →</a></div>
+        <div class="stats">
+          <div class="stat"><strong>100%</strong><div>Satisfaction</div></div>
+          <div class="stat"><strong>500+</strong><div>Happy Clients</div></div>
+          <div class="stat"><strong>5+</strong><div>Years Experience</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-head reveal"><div class="kicker">What We Do</div><h2 class="section-title">Our Cleaning <span>Services</span></h2><p>Professional solutions to keep your spaces clean, healthy and comfortable.</p></div>
+      <div class="grid">
+        <article class="card reveal"><div class="card-img"><div class="icon">🛋</div></div><div class="card-body"><h3>Sofa Cleaning</h3><p>Deep cleaning to remove dirt, stains and bad odor from your sofa.</p><div class="learn">Learn More →</div></div></article>
+        <article class="card reveal"><div class="card-img"><div class="icon">🚿</div></div><div class="card-body"><h3>Washroom Cleaning</h3><p>Hygienic and detailed cleaning for fresh, spotless washrooms.</p><div class="learn">Learn More →</div></div></article>
+        <article class="card reveal"><div class="card-img"><div class="icon">✨</div></div><div class="card-body"><h3>Marble Polishing</h3><p>Professional polishing to restore the shine and beauty of marble.</p><div class="learn">Learn More →</div></div></article>
+        <article class="card reveal"><div class="card-img"><div class="icon">🦟</div></div><div class="card-body"><h3>Pest Control</h3><p>Reliable protection for your home and office from harmful pests.</p><div class="learn">Learn More →</div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="why">
+    <div class="container">
+      <div class="section-head reveal"><div class="kicker">Why Choose Us</div><h2 class="section-title">Why Dhaka <span>Clean Masters?</span></h2></div>
+      <div class="why-grid">
+        <div class="why-item reveal"><div class="why-icon">✓</div><h3>Professional Team</h3><p>Trained, experienced and friendly cleaning experts.</p></div>
+        <div class="why-item reveal"><div class="why-icon">♻</div><h3>Eco-Friendly</h3><p>Safe and environmentally friendly cleaning solutions.</p></div>
+        <div class="why-item reveal"><div class="why-icon">◷</div><h3>On-Time Service</h3><p>We value your time and arrive as scheduled.</p></div>
+        <div class="why-item reveal"><div class="why-icon">★</div><h3>Satisfaction</h3><p>We focus on quality and customer satisfaction.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="container">
+      <div class="section-head reveal"><div class="kicker">Our Work</div><h2 class="section-title">Our Recent <span>Work</span></h2><p>A glimpse of our professional cleaning projects.</p></div>
+      <div class="work-grid">
+        <div class="work reveal"><span>Sofa Cleaning</span></div><div class="work reveal"><span>Office Cleaning</span></div><div class="work reveal"><span>Floor & Marble</span></div><div class="work reveal"><span>Washroom Cleaning</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="cta">
+    <div class="container cta-inner reveal">
+      <div><h2>Ready for a Cleaner Space?</h2><p>Call Dhaka Clean Masters today for professional cleaning service.</p></div>
+      <div class="actions"><a class="btn primary" href="tel:+8801952189284">☎ Call Now</a><a class="btn" href="mailto:dhakacleanmasters@gmail.com">✉ Email Us</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><a href="#home" class="logo"><div class="logo-mark"><span>✦</span></div><div>DHAKA<small>CLEAN MASTERS</small></div></a><p style="margin-top:15px">Professional cleaning services across Dhaka. Your cleanliness is our responsibility.</p></div>
+      <div><h3 class="footer-title">Quick Links</h3><a href="#home">Home</a><a href="#services">Services</a><a href="#why">Why Choose Us</a><a href="#work">Our Work</a></div>
+      <div><h3 class="footer-title">Contact Us</h3><a href="tel:+8801952189284">☎ 01952-189284</a><a href="mailto:dhakacleanmasters@gmail.com">✉ dhakacleanmasters@gmail.com</a><p>📍 Dhaka, Bangladesh</p></div>
+      <div><h3 class="footer-title">Our Services</h3><a href="#services">▸ Sofa Cleaning</a><a href="#services">▸ Washroom Cleaning</a><a href="#services">▸ Marble Polishing</a><a href="#services">▸ Pest Control</a></div>
+    </div>
+    <div class="copyright">© 2026 Dhaka Clean Masters. All Rights Reserved.</div>
+  </div>
+</footer>
+<a class="float-call" href="tel:+8801952189284" aria-label="Call Dhaka Clean Masters">☎</a>
+
+<script>
+  const items = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('show'); observer.unobserve(entry.target); }});
+  }, {threshold:.12});
+  items.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
